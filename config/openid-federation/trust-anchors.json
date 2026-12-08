@@ -4,6 +4,7 @@
     "subordinates": [
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11040/im-reg-sc",
+        "entity-types": ["federation_entity"],
         "jwks": "federation:im-reg-sc",
         "policy": {
           "id": "sweden-connect-trust-anchor-policy",
@@ -183,6 +184,7 @@
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11040/im-reg-sc-op",
+        "entity-types": ["federation_entity"],
         "jwks": "federation:im-reg-sc-op",
         "policy": {
           "id": "sweden-connect-trust-anchor-policy",
@@ -362,10 +364,12 @@
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11040/tmi-loa",
+        "entity-types": ["federation_entity"],
         "jwks": "federation:tmi-loa"
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11040/tmi-contracts",
+        "entity-types": ["federation_entity"],
         "jwks": "federation:tmi-contracts"
       }
     ],
@@ -385,6 +389,7 @@
     "subordinates": [
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11030/testrp1",
+        "entity-types": ["openid_relying_party"],
         "jwks": "public:test-client",
         "metadata": {
           "openid_relying_party": {
@@ -425,6 +430,7 @@
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11030/testrp2",
+        "entity-types": ["openid_relying_party"],
         "jwks": "public:test-client",
         "metadata": {
           "openid_relying_party": {
@@ -465,6 +471,7 @@
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11030/testrp3",
+        "entity-types": ["openid_relying_party"],
         "jwks": "public:test-client",
         "metadata": {
           "openid_relying_party": {
@@ -505,6 +512,7 @@
       },
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11020/testmyeid",
+        "entity-types": ["openid_relying_party"],
         "jwks": "public:test-my-eid",
         "metadata": {
           "openid_relying_party": {
@@ -550,6 +558,7 @@
     "subordinates": [
       {
         "entity-identifier": "https://local.fed.swedenconnect.se:11010",
+        "entity-types": ["openid_provider"],
         "jwks": "public:reference-authn-server",
         "metadata": {
           "openid_provider": {
